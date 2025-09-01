@@ -1,0 +1,24 @@
+{
+  "name": "bodyequery",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && nodemon server.js"
+  },
+  "keywords": [
+    "backend",
+    "get",
+    "nodejs",
+    "express"
+  ],
+  "author": "Tupi",
+  "license": "MIT",
+  "description": "Atividade API Body Query",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
